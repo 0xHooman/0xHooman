@@ -28,6 +28,8 @@ My focus is **agentic AI in production**: agents that take actions through tools
 
 ## What I've built
 
+> The product code lives in private company repositories, so it shows on my contribution graph rather than here. The case studies below explain what I built, and the open-source repos show how I write code.
+
 | Product | What it is | My role |
 |---|---|---|
 | [**ConnectDial**](https://github.com/0xHooman/connectdial) · [connectdial.com](https://connectdial.com) | AI WhatsApp CRM: autonomous sales agent, multimodal understanding, natural-language analytics, calling, campaigns. Live on Google Play. | Architected and built it end to end |

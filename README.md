@@ -1,115 +1,182 @@
-<h1 align="center">Suryanshu Yadav</h1>
-
 <p align="center">
-  <b>Applied AI Engineer · Agentic AI &amp; LLM Systems · Full-Stack</b><br/>
-  Founding Engineer at Adsdial Private Limited, building <a href="https://connectdial.com">ConnectDial</a> and <a href="https://adsdial.com">AdsDial</a>
+  <img src="assets/banner.svg" alt="Suryanshu Yadav: Applied AI Engineer, Agentic AI and LLM Systems" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/suryanshu-yadav"><img src="https://img.shields.io/badge/LinkedIn-suryanshu--yadav-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:suryanshuyadav666@gmail.com"><img src="https://img.shields.io/badge/Email-suryanshuyadav666%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://connectdial.com"><img src="https://img.shields.io/badge/ConnectDial-AI%20WhatsApp%20CRM-25D366?style=flat&logo=whatsapp&logoColor=white" alt="ConnectDial"/></a>
-  <a href="https://adsdial.com"><img src="https://img.shields.io/badge/AdsDial-Ad%20Production%20ERP-1F6FEB?style=flat" alt="AdsDial"/></a>
-  <img src="https://img.shields.io/badge/Based%20in-India-FF9933?style=flat" alt="India"/>
+  <a href="https://linkedin.com/in/suryanshu-yadav"><img src="https://img.shields.io/badge/LinkedIn-suryanshu--yadav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:suryanshuyadav666@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://connectdial.com"><img src="https://img.shields.io/badge/ConnectDial-Live-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="ConnectDial"/></a>
+  <a href="https://adsdial.com"><img src="https://img.shields.io/badge/AdsDial-Live-6366F1?style=for-the-badge" alt="AdsDial"/></a>
 </p>
 
 ---
 
-## About me
+### 👋 About me
 
-I build AI products that run real businesses, not demos. I'm the founding engineer behind two live multi-tenant SaaS platforms, and I own them end to end: architecture, backend, web, mobile, infrastructure and the AI layer on top.
+I build **AI systems that run real businesses**. As founding engineer at Adsdial Private Limited, I own two live multi-tenant SaaS platforms end to end: architecture, backend, web, mobile, infrastructure, and the AI layer on top.
 
-My focus is **agentic AI in production**: agents that take actions through tools, understand images and voice notes, remember each customer, hand off to a human at the right moment, and stay within budget.
+My focus is **agentic AI in production**: agents that take actions through tools, understand images and voice notes, remember every customer, hand off to a human at the right moment, and stay within budget. I also apply **classical ML** where it beats an LLM: scoring, ranking and forecasting with calibrated, explainable models.
 
-- 🤖 Built an autonomous **WhatsApp sales agent** and in-app assistant (~17,000 lines) on Anthropic, OpenAI and Google models
-- 📈 These platforms have **processed US$18,000 in three months** and handle **200–300 inbound leads a day**
-- 🧠 I care about the unglamorous parts: prompt caching, cost per reply, tenant isolation, idempotency, and rolling back safely
-- 🎓 MCA (2024–2026) · BCA (2021–2024)
+```yaml
+role:      Applied AI Engineer · Founding Engineer / Full-Stack Lead
+building:  ConnectDial (AI WhatsApp CRM) · AdsDial (ad-production ERP)
+shipped:   autonomous WhatsApp sales agent (~17k lines) · Text-to-SQL over 74 tables · multimodal memory
+impact:    US$18,000 processed in 3 months · 200–300 inbound leads a day
+```
 
-## What I've built
+---
 
-> The product code lives in private company repositories, so it shows on my contribution graph rather than here. The case studies below explain what I built, and the open-source repos show how I write code.
+### 🧠 AI & ML I've shipped
 
-| Product | What it is | My role |
+| | What | How |
 |---|---|---|
-| [**ConnectDial**](https://github.com/0xHooman/connectdial) · [connectdial.com](https://connectdial.com) | AI WhatsApp CRM: autonomous sales agent, multimodal understanding, natural-language analytics, calling, campaigns. Live on Google Play. | Architected and built it end to end |
-| [**AdsDial**](https://github.com/0xHooman/adsdial) · [adsdial.com](https://adsdial.com) | ERP and creator platform for an ad-production agency: order-to-delivery workflow, payments and payouts, payroll, LLM project copilot | Owned the Go backend, Next.js web and React Native app |
-| **Osenro** · [osenro.com](https://osenro.com) | Laboratory operating system: multi-centre workflows, barcoded samples, analyzer integration, signed PDF reports with QR verification | Independent project |
+| 🤖 | **Autonomous WhatsApp sales agent** | A tool-calling loop on Claude, GPT and Gemini that books demos, sends payment QRs, updates the CRM and escalates to humans. Prompt caching and keyword pre-filters keep cost per reply low. |
+| 👁️ | **Multimodal customer memory** | Images, voice notes (speech-to-text), videos and documents get described asynchronously, so the agent never forgets what a customer sent |
+| 🗄️ | **Natural-language analytics** | Text-to-SQL across 74 tables, tenant-locked by CTE shadowing, read-only, with a second model that reviews each answer |
+| 📈 | **Lead-scoring model** | Calibrated classifier with a leakage-safe time split, lift and calibration evaluation, per-lead reason codes and a FastAPI service |
+| 📣 | **Ads feedback loop** | Meta Conversions API with click-to-WhatsApp attribution, so ad spend optimises for buyers |
 
-## Open source
+---
 
-Production-tested pieces extracted from these platforms, each rewritten to stand alone, with tests:
+### 🚀 Featured work
 
-| | Repo | Why it's interesting |
-|---|---|---|
-| 🧠 | [**safe-text-to-sql**](https://github.com/0xHooman/safe-text-to-sql) | Lets an LLM query a multi-tenant Postgres DB without writing data or crossing tenants: CTE shadowing, nulled secret columns, read-only transactions, and an adversarial review of every answer |
-| 🔌 | [**llm-provider-adapter**](https://github.com/0xHooman/llm-provider-adapter) | One tool-calling interface over Claude, OpenAI and Gemini, with prompt caching, image input, a safe tool loop and fallback models |
-| 📣 | [**meta-capi-ctwa**](https://github.com/0xHooman/meta-capi-ctwa) | Meta Conversions API with click-to-WhatsApp attribution, deduplication and part-payment handling, built from real API rejections |
-| 💳 | [**razorpay-lite**](https://github.com/0xHooman/razorpay-lite) | A dependency-free Razorpay client whose signature checks never crash and where the server, not the browser, decides "paid" |
-| 🚀 | [**docker-ota-deploy**](https://github.com/0xHooman/docker-ota-deploy) | Ships a frontend into a running container in seconds, with guard rails, image snapshots and one-command rollback |
-| 🎨 | [**react-ui-bits**](https://github.com/0xHooman/react-ui-bits) | Accessible React + Tailwind components: star rating, status pill, skeletons |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Tech I work with
+#### [ConnectDial](https://github.com/0xHooman/connectdial)
+AI WhatsApp CRM: autonomous sales agent, multimodal memory, Text-to-SQL analytics, calling and campaigns. Live on Google Play.
 
-**AI & LLM:** agentic AI · function calling · multimodal · context engineering · prompt caching · human-in-the-loop · Text-to-SQL
+`TypeScript` `Node.js` `PostgreSQL` `Claude` `Gemini` `WhatsApp API`
 
-<p>
-  <img src="https://img.shields.io/badge/Anthropic-191919?style=flat&logo=anthropic&logoColor=white" alt="Anthropic"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" alt="OpenAI"/>
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/Groq-F55036?style=flat" alt="Groq"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+</td>
+<td width="50%" valign="top">
+
+#### [AdsDial](https://github.com/0xHooman/adsdial)
+ERP and creator platform for an ad agency: order-to-delivery, payment splits and payouts, payroll, LLM project copilot.
+
+`Go` `PostgreSQL` `Next.js` `React Native` `Razorpay` `ffmpeg`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [safe-text-to-sql](https://github.com/0xHooman/safe-text-to-sql)
+Let an LLM query a multi-tenant Postgres database without writing data or crossing tenants. Five safety layers, 15 tests.
+
+`LLM` `Security` `PostgreSQL` `TypeScript`
+
+</td>
+<td width="50%" valign="top">
+
+#### [lead-scoring-ml](https://github.com/0xHooman/lead-scoring-ml)
+Which lead to call first? Calibrated classifier, 2.7× lift in the top 10%, a leakage trap caught on purpose, reason codes, and an API.
+
+`scikit-learn` `pandas` `FastAPI` `Python`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [llm-provider-adapter](https://github.com/0xHooman/llm-provider-adapter)
+One tool-calling interface over Claude, OpenAI and Gemini, with prompt caching, images, a safe tool loop and fallbacks.
+
+`Agents` `Function calling` `TypeScript`
+
+</td>
+<td width="50%" valign="top">
+
+#### [meta-capi-ctwa](https://github.com/0xHooman/meta-capi-ctwa)
+Meta Conversions API with click-to-WhatsApp attribution, deduplication and part-payment handling.
+
+`Marketing tech` `Attribution` `TypeScript`
+
+</td>
+</tr>
+</table>
+
+<sub>Also: <a href="https://github.com/0xHooman/razorpay-lite">razorpay-lite</a> · <a href="https://github.com/0xHooman/docker-ota-deploy">docker-ota-deploy</a> · <a href="https://github.com/0xHooman/react-ui-bits">react-ui-bits</a> · <b>Osenro</b>, a laboratory OS with Ed25519-signed reports (<a href="https://osenro.com">osenro.com</a>)</sub>
+
+> The product code lives in private company repositories, so it shows on my contribution graph rather than here. The case studies explain what I built, and the open-source repos show how I write code.
+
+---
+
+### 🛠️ Stack
+
+**AI / ML**<br/>
+<img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
+
+**Backend & data**<br/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+
+**Frontend & mobile**<br/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+
+**Infrastructure & integrations**<br/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/WhatsApp%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Meta%20CAPI-0866FF?style=flat-square&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white"/>
+<img src="https://img.shields.io/badge/ffmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white"/>
+
+---
+
+### 📊 GitHub activity
+
+<p align="center">
+  <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="100%"/>
+</p>
+<p align="center">
+  <img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" width="49%"/>
+  <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most-used languages" width="49%"/>
 </p>
 
-**Backend & data**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xHooman/0xHooman/output/github-snake-dark.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/0xHooman/0xHooman/output/github-snake.svg"/>
+</picture>
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" alt="Prisma"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB"/>
-</p>
+---
 
-**Frontend & mobile**
+### 💼 Experience
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React Native"/>
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white" alt="Expo"/>
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-</p>
+**Founding Engineer / Full-Stack Lead**, Adsdial Private Limited · *Feb 2024 – present*<br/>
+**Junior Software Engineer**, E-ChatBook Production · *Nov 2022 – Feb 2024*: hospitality apps, OpenAI customer-service automation<br/>
+**Python Developer Intern**, SSIT Services: hotel booking and guest-service workflows
 
-**Infrastructure & integrations**
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white" alt="Nginx"/>
-  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat&logo=caddy&logoColor=white" alt="Caddy"/>
-  <img src="https://img.shields.io/badge/Cloudflare%20R2-F38020?style=flat&logo=cloudflare&logoColor=white" alt="Cloudflare R2"/>
-  <img src="https://img.shields.io/badge/WhatsApp%20Cloud%20API-25D366?style=flat&logo=whatsapp&logoColor=white" alt="WhatsApp Cloud API"/>
-  <img src="https://img.shields.io/badge/Meta%20CAPI-0866FF?style=flat&logo=meta&logoColor=white" alt="Meta Conversions API"/>
-  <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat&logo=razorpay&logoColor=white" alt="Razorpay"/>
-  <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=twilio&logoColor=white" alt="Twilio"/>
-  <img src="https://img.shields.io/badge/ffmpeg-007808?style=flat&logo=ffmpeg&logoColor=white" alt="ffmpeg"/>
-</p>
-
-## Experience
-
-- **Founding Engineer / Full-Stack Lead**, Adsdial Private Limited · Feb 2024 – present
-- **Junior Software Engineer**, E-ChatBook Production · Nov 2022 – Feb 2024 (hospitality apps; OpenAI customer-service automation)
-- **Python Developer Intern**, SSIT Services (hotel booking and guest-service workflows)
-
-**Certifications:** OpenAI Prompt Engineering for Developers · DeepLearning.AI ChatGPT Prompt Engineering · LangChain Bootcamp · Hugging Face Transformers 101
+🎓 **MCA**, Maharaja Agrasen Himalayan Garhwal University (2024–2026) · **BCA**, IMS Ghaziabad (2021–2024)<br/>
+📜 OpenAI Prompt Engineering for Developers · DeepLearning.AI ChatGPT Prompt Engineering · LangChain Bootcamp · Hugging Face Transformers 101
 
 ---
 
 <p align="center">
-  Open to <b>Applied AI / LLM engineering</b> roles. Reach me on <a href="https://linkedin.com/in/suryanshu-yadav">LinkedIn</a> or by <a href="mailto:suryanshuyadav666@gmail.com">email</a>.
+  <b>Open to Applied AI / LLM / ML engineering roles.</b><br/>
+  <a href="https://linkedin.com/in/suryanshu-yadav">LinkedIn</a> · <a href="mailto:suryanshuyadav666@gmail.com">Email</a>
 </p>
